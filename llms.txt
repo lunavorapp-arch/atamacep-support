@@ -1,0 +1,27 @@
+# AtamaCep (Atama Cep)
+
+> Türkiye'de resmî kaynaklardan KPSS, memur alımı, 4/B sözleşmeli personel, sürekli işçi ve akademik kamu ilanlarını tek yerde sunan; KPSS P3/P93/P94 puan hesaplama, profil eşleştirme ("Bana Göre") ve kategorili anlık bildirimler sağlayan bağımsız iOS ve Android mobil uygulaması.
+
+## Resmî Bağlantılar
+- [App Store (iOS, Türkiye)](https://apps.apple.com/tr/app/id6836329626): Atama Cep: KPSS ve Kamu İlanı (`com.lunavor.atamacep`, App ID `6836329626`)
+- [Google Play (Android)](https://play.google.com/store/apps/details?id=com.lunavor.atamacep): AtamaCep (`com.lunavor.atamacep`)
+- [Destek & Bilgi Sayfası](https://lunavorapp-arch.github.io/atamacep-support/)
+- Geliştirici: Lunavor (`lunavor.app@gmail.com`)
+
+## Temel Özellikler
+- **Kamu Personeli İlan Akışı:** Bakanlıklar, üniversiteler, emniyet ve diğer kamu kurumlarının memur, 4/B sözleşmeli, sürekli işçi ve akademik alım ilanları tek yerde.
+- **Bana Göre (Profil Eşleştirme):** Mezuniyet düzeyi (ortaöğretim, ön lisans, lisans), KPSS puan türü/puanı ve şehir tercihine göre uygun kadro eşleştirmesi.
+- **Kadro ve Şart Kartları:** Kontenjan, öğrenim koşulu, KPSS alt puanı, başvuru takvimi ve doğrudan resmî kaynak/başvuru bağlantıları.
+- **KPSS Puan Hesaplama:** Genel Yetenek / Genel Kültür doğru-yanlış girişiyle P3 (Lisans), P93 (Ön Lisans) ve P94 (Ortaöğretim) tahmini puan hesabı.
+- **Kategorili Anlık Bildirimler:** Yeni İlanlar, Başvuru Hatırlatma, Duyuru ve Üyelik kategorilerinde ayrı gruplanan bildirimler.
+- **Güvenli Giriş:** Google ile Devam Et ve Apple ile Giriş Yap.
+
+## Önemli Şeffaflık Notu
+AtamaCep bir kamu kurumu değildir ve herhangi bir devlet kuruluşunu temsil etmez. Yalnızca kamuya açık resmî kaynaklardaki ilanları adayların kolay takip edebilmesi için derler; tüm resmî başvurular ilgili kurumun belirlediği kanallardan yapılır.
+
+## Yasal ve Destek Belgeleri
+- [Gizlilik Politikası](https://lunavorapp-arch.github.io/atamacep-support/privacy.html)
+- [KVKK Aydınlatma Metni](https://lunavorapp-arch.github.io/atamacep-support/kvkk.html)
+- [Kullanım Koşulları](https://lunavorapp-arch.github.io/atamacep-support/terms.html)
+- [Abonelik Koşulları](https://lunavorapp-arch.github.io/atamacep-support/subscription.html)
+- [Hesap ve Veri Silme](https://lunavorapp-arch.github.io/atamacep-support/account-deletion.html)
